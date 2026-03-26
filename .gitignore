@@ -1,0 +1,7 @@
+credentials.json
+token.json
+drive_cache.json
+*.pdf
+__pycache__/
+*.pyc
+.venv/
